@@ -1,120 +1,49 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Steven Adel Adly - Computer Science Student, DevOps and Networking">
+</p>
 
-# Steven Adel Adly
+<p align="center">
+  <a href="https://github.com/stevenadel21"><img src="./assets/btn-github.svg" alt="GitHub"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/steven-adel-46571b350/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:stevvvenadel21@gmail.com"><img src="./assets/btn-email.svg" alt="Email"></a>&nbsp;
+  <a href="https://stevenadel21.github.io/Steven_Adel_CV.pdf"><img src="./assets/btn-cv.svg" alt="CV"></a>
+</p>
 
-**Computer Science Student — DevOps & Networking · Cairo, Egypt**
+<p align="center"><img src="./assets/heading-about.svg" width="100%" alt="about_me"></p>
+<p align="center"><img src="./assets/about.svg" width="100%" alt="About Steven Adel Adly: third-year CS student at Helwan University, focused on DevOps and Networking"></p>
 
-```bash
-$ whoami
-> third-year CS student @ Helwan University, class of 2028
-> focused on DevOps, networking and reliable systems
-$ status
-> available for internship opportunities
-```
+<p align="center"><img src="./assets/heading-skills.svg" width="100%" alt="skills"></p>
+<p align="center"><img src="./assets/skills.svg" width="100%" alt="Skills: Python, C++, JavaScript, HTML, CSS, SQL, Git, GitHub, Docker, Kafka, NiFi, Spark, PostgreSQL, Oracle, Streamlit"></p>
 
-[![github](https://img.shields.io/badge/%3E_github-0d1420?style=for-the-badge&logo=github&logoColor=5eead4)](https://github.com/stevenadel21)
-[![linkedin](https://img.shields.io/badge/%3E_linkedin-0d1420?style=for-the-badge&logo=linkedin&logoColor=5eead4)](https://www.linkedin.com/in/steven-adel-46571b350/)
-[![email](https://img.shields.io/badge/%3E_email-0d1420?style=for-the-badge&logo=gmail&logoColor=5eead4)](mailto:stevvvenadel21@gmail.com)
+<p align="center"><img src="./assets/heading-projects.svg" width="100%" alt="projects"></p>
 
-</div>
+**▸ Real-Time Water Pipeline Leak Detection** — streaming pipeline: Python producer → Kafka → NiFi ETL → Spark Streaming → PostgreSQL. Detects leaks and bursts on sliding one-minute windows, rejects invalid readings, tracks reservoir levels. Fully containerized with Docker Compose.
 
----
+**▸ Information Retrieval System** — PySpark positional index, TF-IDF weighted vectors with L2 normalization, dot-product ranking. Term, phrase and Boolean queries, any dataset folder, Streamlit web interface, 86 automated tests.
 
-## `// about_me`
+**▸ Restaurant Orders Database** — Oracle FREEPDB1: users, roles and privileges via the data dictionary; constrained schema with sequences, views and an audit trigger; PL/SQL functions and an order-placement procedure; locking and deadlock demos.
 
-```json
-{
-  "name": "Steven Adel Adly",
-  "university": "Faculty of Computers and Artificial Intelligence, Helwan University",
-  "year": "3rd year, expected 2028",
-  "focus": ["DevOps", "Networking"],
-  "currently_learning": ["Git & GitHub", "Networking", "DevOps"],
-  "spoken_languages": ["Arabic (native)", "English (B1+)", "Italian (A1)"]
-}
-```
-
----
-
-## `// skills`
-
-**languages**
-
-![Python](https://img.shields.io/badge/Python-0d1420?style=flat-square&logo=python&logoColor=5eead4)
-![C++](https://img.shields.io/badge/C++-0d1420?style=flat-square&logo=cplusplus&logoColor=5eead4)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1420?style=flat-square&logo=javascript&logoColor=5eead4)
-![HTML5](https://img.shields.io/badge/HTML5-0d1420?style=flat-square&logo=html5&logoColor=5eead4)
-![CSS3](https://img.shields.io/badge/CSS3-0d1420?style=flat-square&logo=css3&logoColor=5eead4)
-![SQL](https://img.shields.io/badge/SQL-0d1420?style=flat-square&logo=mysql&logoColor=5eead4)
-
-**tools**
-
-![Git](https://img.shields.io/badge/Git-0d1420?style=flat-square&logo=git&logoColor=5eead4)
-![GitHub](https://img.shields.io/badge/GitHub-0d1420?style=flat-square&logo=github&logoColor=5eead4)
-
-**used in course projects**
-
-![PySpark](https://img.shields.io/badge/PySpark-0d1420?style=flat-square&logo=apachespark&logoColor=5eead4)
-![Kafka](https://img.shields.io/badge/Kafka-0d1420?style=flat-square&logo=apachekafka&logoColor=5eead4)
-![NiFi](https://img.shields.io/badge/NiFi-0d1420?style=flat-square&logo=apache&logoColor=5eead4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1420?style=flat-square&logo=postgresql&logoColor=5eead4)
-![Oracle](https://img.shields.io/badge/Oracle_DB-0d1420?style=flat-square&logo=oracle&logoColor=5eead4)
-![Docker](https://img.shields.io/badge/Docker-0d1420?style=flat-square&logo=docker&logoColor=5eead4)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1420?style=flat-square&logo=streamlit&logoColor=5eead4)
-
----
-
-## `// projects`
-
-### ▸ Real-Time Water Pipeline Leak Detection
-Real-time streaming pipeline: Python producer → Kafka → NiFi ETL → Spark Streaming → PostgreSQL. Detects leaks and bursts on sliding one-minute windows, rejects invalid sensor readings, and tracks reservoir levels. Fully containerized with Docker Compose.
-
-![Kafka](https://img.shields.io/badge/Kafka-0d1420?style=flat-square&logo=apachekafka&logoColor=5eead4)
-![NiFi](https://img.shields.io/badge/NiFi-0d1420?style=flat-square&logo=apache&logoColor=5eead4)
-![Spark Streaming](https://img.shields.io/badge/Spark_Streaming-0d1420?style=flat-square&logo=apachespark&logoColor=5eead4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1420?style=flat-square&logo=postgresql&logoColor=5eead4)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-0d1420?style=flat-square&logo=docker&logoColor=5eead4)
-
-### ▸ Information Retrieval System
-Search and ranking engine for text collections: PySpark positional index, TF-IDF weighted vectors with L2 normalization, dot-product similarity ranking. Term, phrase and Boolean (AND / AND NOT) queries, any dataset folder, Streamlit web interface, 86 automated tests.
-
-![Python](https://img.shields.io/badge/Python-0d1420?style=flat-square&logo=python&logoColor=5eead4)
-![PySpark](https://img.shields.io/badge/PySpark-0d1420?style=flat-square&logo=apachespark&logoColor=5eead4)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1420?style=flat-square&logo=streamlit&logoColor=5eead4)
-
-### ▸ Restaurant Orders Database
-Oracle Database project: user, role and privilege administration verified through data dictionary views; constrained schema with sequences, views and an audit trigger; PL/SQL functions and an order-placement procedure; row-locking and deadlock scenarios.
-
-![Oracle](https://img.shields.io/badge/Oracle_DB-0d1420?style=flat-square&logo=oracle&logoColor=5eead4)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-0d1420?style=flat-square&logo=oracle&logoColor=5eead4)
-![SQL](https://img.shields.io/badge/SQL-0d1420?style=flat-square&logo=mysql&logoColor=5eead4)
-
----
-
-## `// stats`
+<p align="center"><img src="./assets/heading-stats.svg" width="100%" alt="stats"></p>
 
 <div align="center">
 
-![Steven's GitHub stats](https://github-readme-stats.vercel.app/api?username=stevenadel21&show_icons=true&hide_border=true&bg_color=0d1420&title_color=5eead4&icon_color=5eead4&text_color=a8b3c5)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stevenadel21&layout=compact&hide_border=true&bg_color=0d1420&title_color=5eead4&text_color=a8b3c5)
+![Steven's GitHub stats](https://github-readme-stats.vercel.app/api?username=stevenadel21&show_icons=true&hide_border=true&bg_color=090A0F&title_color=FF6B35&icon_color=FF9F1C&text_color=F5F5F5)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stevenadel21&layout=compact&hide_border=true&bg_color=090A0F&title_color=FF6B35&text_color=F5F5F5)
+
+![Streak](https://streak-stats.demolab.com?user=stevenadel21&hide_border=true&background=090A0F&ring=FF6B35&fire=FF9F1C&currStreakLabel=FF9F1C&sideLabels=F5F5F5&dates=8b93a7&currStreakNum=F5F5F5&sideNums=F5F5F5)
 
 </div>
 
----
-
-## `// contact`
+<p align="center"><img src="./assets/heading-contact.svg" width="100%" alt="contact"></p>
 
 <div align="center">
 
-[![explore_portfolio](https://img.shields.io/badge/%5B_explore_portfolio_%5D-5eead4?style=for-the-badge&logoColor=0d1420)](https://stevenadel21.github.io/)
+[![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=FF9F1C&center=true&vCenter=true&width=520&lines=open+to+internship+opportunities;DevOps+%26+networking+enthusiast;always+learning%2C+always+building)](https://github.com/stevenadel21)
 
-![available](https://img.shields.io/badge/%E2%97%8F_AVAILABLE_FOR_INTERNSHIP_OPPORTUNITIES-0d1420?style=for-the-badge&labelColor=0d1420&color=0d1420&logoColor=5eead4)
-
-[![github](https://img.shields.io/badge/%3E_github-0d1420?style=for-the-badge&logo=github&logoColor=5eead4)](https://github.com/stevenadel21)
-[![linkedin](https://img.shields.io/badge/%3E_linkedin-0d1420?style=for-the-badge&logo=linkedin&logoColor=5eead4)](https://www.linkedin.com/in/steven-adel-46571b350/)
-[![email](https://img.shields.io/badge/%3E_email-0d1420?style=for-the-badge&logo=gmail&logoColor=5eead4)](mailto:stevvvenadel21@gmail.com)
-
-```js
-console.log("Learn. Build. Deploy.");
-```
+[![explore_portfolio](https://img.shields.io/badge/%5B_explore_portfolio_%5D-FF6B35?style=for-the-badge&logoColor=090A0F)](https://stevenadel21.github.io/)
 
 </div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B35,100:090A0F&height=110&section=footer" width="100%" alt="">
+</p>
