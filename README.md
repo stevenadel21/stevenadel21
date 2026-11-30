@@ -9,13 +9,13 @@
   <a href="https://stevenadel21.github.io/Steven_Adel_CV.pdf"><img src="./assets/btn-cv.svg" alt="CV"></a>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/stevenadel21/stevenadel21/main/assets/heading-about.svg?v=2" width="100%" alt="about_me"></p>
+<p align="center"><img src="./assets/hd-about.svg" width="100%" alt="about_me"></p>
 <p align="center"><img src="./assets/about.svg" width="100%" alt="About Steven Adel Adly: third-year CS student at Helwan University, focused on DevOps and Networking"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/stevenadel21/stevenadel21/main/assets/heading-skills.svg?v=2" width="100%" alt="skills"></p>
+<p align="center"><img src="./assets/hd-skills.svg" width="100%" alt="skills"></p>
 <p align="center"><img src="./assets/skills.svg" width="100%" alt="Skills: Python, C++, JavaScript, HTML, CSS, SQL, Git, GitHub, Docker, Kafka, NiFi, Spark, PostgreSQL, Oracle, Streamlit"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/stevenadel21/stevenadel21/main/assets/heading-projects.svg?v=2" width="100%" alt="projects"></p>
+<p align="center"><img src="./assets/hd-projects.svg" width="100%" alt="projects"></p>
 
 **▸ Real-Time Water Pipeline Leak Detection** — streaming pipeline: Python producer → Kafka → NiFi ETL → Spark Streaming → PostgreSQL. Detects leaks and bursts on sliding one-minute windows, rejects invalid readings, tracks reservoir levels. Fully containerized with Docker Compose.
 
@@ -23,7 +23,7 @@
 
 **▸ Restaurant Orders Database** — Oracle FREEPDB1: users, roles and privileges via the data dictionary; constrained schema with sequences, views and an audit trigger; PL/SQL functions and an order-placement procedure; locking and deadlock demos.
 
-<p align="center"><img src="https://raw.githubusercontent.com/stevenadel21/stevenadel21/main/assets/heading-stats.svg?v=2" width="100%" alt="stats"></p>
+<p align="center"><img src="./assets/hd-stats.svg" width="100%" alt="stats"></p>
 
 <div align="center">
 
@@ -34,7 +34,7 @@
 
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/stevenadel21/stevenadel21/main/assets/heading-contact.svg?v=2" width="100%" alt="contact"></p>
+<p align="center"><img src="./assets/hd-contact.svg" width="100%" alt="contact"></p>
 
 <div align="center">
 
