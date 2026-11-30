@@ -9,21 +9,19 @@
   <a href="https://stevenadel21.github.io/Steven_Adel_CV.pdf"><img src="./assets/btn3-cv.svg" alt="CV"></a>
 </p>
 
-<p align="center"><img src="./assets/hd3-about.svg" width="100%" alt="about_me"></p>
+<p align="center"><img src="./assets/hd4-about.svg" width="100%" alt="about_me"></p>
 <p align="center"><img src="./assets/about3.svg" width="100%" alt="About Steven Adel Adly: third-year CS student at Capital University, focused on DevOps and Networking"></p>
 
-<p align="center"><img src="./assets/hd3-skills.svg" width="100%" alt="skills"></p>
-<p align="center"><img src="./assets/skills3.svg" width="100%" alt="Skills: Python, C++, JavaScript, HTML, CSS, SQL, Git, GitHub, Docker, Kafka, NiFi, Spark, PostgreSQL, Oracle, Streamlit"></p>
+<p align="center"><img src="./assets/hd4-skills.svg" width="100%" alt="skills"></p>
+<p align="center"><img src="./assets/skills4.svg" width="100%" alt="Skills: Python, C++, JavaScript, HTML and CSS, SQL, Git and GitHub, data structures, algorithms, troubleshooting, problem solving, communication, teamwork"></p>
 
-<p align="center"><img src="./assets/hd3-projects.svg" width="100%" alt="projects"></p>
+<p align="center"><img src="./assets/hd4-experience.svg" width="100%" alt="experience"></p>
+<p align="center"><img src="./assets/experience4.svg" width="100%" alt="Experience: Sales and Customer Service Rep at Orange Egypt, AI Data Labeling Agent at Mirco Engineering, Telesales Closer at Smart Cubes, Customer Support Agent at Heart Attack, Sales Associate at an eyewear store"></p>
 
-**▸ Real-Time Water Pipeline Leak Detection** — streaming pipeline: Python producer → Kafka → NiFi ETL → Spark Streaming → PostgreSQL. Detects leaks and bursts on sliding one-minute windows, rejects invalid readings, tracks reservoir levels. Fully containerized with Docker Compose.
+<p align="center"><img src="./assets/hd4-projects.svg" width="100%" alt="projects"></p>
+<p align="center"><img src="./assets/projects4.svg" width="100%" alt="Projects: Real-Time Water Pipeline Leak Detection, Information Retrieval System, Restaurant Orders Database"></p>
 
-**▸ Information Retrieval System** — PySpark positional index, TF-IDF weighted vectors with L2 normalization, dot-product ranking. Term, phrase and Boolean queries, any dataset folder, Streamlit web interface, 86 automated tests.
-
-**▸ Restaurant Orders Database** — Oracle FREEPDB1: users, roles and privileges via the data dictionary; constrained schema with sequences, views and an audit trigger; PL/SQL functions and an order-placement procedure; locking and deadlock demos.
-
-<p align="center"><img src="./assets/hd3-contact.svg" width="100%" alt="contact"></p>
+<p align="center"><img src="./assets/hd4-contact.svg" width="100%" alt="contact"></p>
 
 <div align="center">
 
