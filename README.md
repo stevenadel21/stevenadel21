@@ -16,7 +16,7 @@
 <p align="center"><img src="./assets/skills4.svg" width="100%" alt="Skills: Python, C++, JavaScript, HTML and CSS, SQL, Git and GitHub, data structures, algorithms, troubleshooting, problem solving, communication, teamwork"></p>
 
 <p align="center"><img src="./assets/hd4-experience.svg" width="100%" alt="experience"></p>
-<p align="center"><img src="./assets/experience4.svg" width="100%" alt="Experience: Sales and Customer Service Rep at Orange Egypt, AI Data Labeling Agent at Mirco Engineering, Telesales Closer at Smart Cubes, Customer Support Agent at Heart Attack, Sales Associate at an eyewear store"></p>
+<p align="center"><img src="./assets/experience4.svg" width="100%" alt="Experience: Data Validation at inDrive across Africa, Sales and Customer Service Rep at Orange Egypt, AI Data Labeling Agent at Mirco Engineering, Telesales Closer at Smart Cubes, Customer Support Agent at Heart Attack, Sales Associate at an eyewear store"></p>
 
 <p align="center"><img src="./assets/hd4-projects.svg" width="100%" alt="projects"></p>
 <p align="center"><img src="./assets/projects4.svg" width="100%" alt="Projects: Real-Time Water Pipeline Leak Detection, Information Retrieval System, Restaurant Orders Database"></p>
